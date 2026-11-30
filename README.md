@@ -1,6 +1,6 @@
 # Agris Miezītis
 
-Final-year electrical engineering student at Riga Technical University and a Methods Engineer intern at Schneider Electric. I design and build automated systems, from the circuit board to the firmware to the parts that hold it together.
+Final-year electrical engineering student at Riga Technical University and a Junior Quality Engineer at Schneider Electric. I design and build automated systems, from the circuit board to the firmware to the parts that hold it together.
 
 Graduating June 2027 and open to engineering roles in automation and embedded systems.
 
