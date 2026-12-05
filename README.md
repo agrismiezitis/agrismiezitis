@@ -6,6 +6,6 @@ Graduating June 2027 and open to engineering roles in automation and embedded sy
 
 **Tools I use:** AVR at register level · STM32 · ESP32 · Altium Designer · SolidWorks · 3D printing
 
-**Projects:** [engineering-projects](https://github.com/BarleyAa/engineering-projects) holds the write-ups, code and design files for an AC/DC power meter, an automated growhouse, a timer relay PCB, a phone-controlled smart lock and a DC motor controller.
+**Projects:** [engineering-projects](https://github.com/agrismiezitis/engineering-projects) holds the write-ups, code and design files for an AC/DC power meter, an automated growhouse, a timer relay PCB, a phone-controlled smart lock and a DC motor controller.
 
 📍 Riga, Latvia · [LinkedIn](https://www.linkedin.com/in/agrismiezitis/)
