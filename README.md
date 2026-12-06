@@ -8,4 +8,4 @@ Graduating June 2027 and open to engineering roles in automation and embedded sy
 
 **Projects:** [engineering-projects](https://github.com/agrismiezitis/engineering-projects) holds the write-ups, code and design files for an AC/DC power meter, an automated growhouse, a timer relay PCB, a phone-controlled smart lock and a DC motor controller.
 
-📍 Riga, Latvia · [LinkedIn](https://www.linkedin.com/in/agrismiezitis/)
+📍 Riga, Latvia · [agrismiezitis.id.lv](https://agrismiezitis.id.lv) · [LinkedIn](https://www.linkedin.com/in/agrismiezitis/)
